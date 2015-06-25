@@ -7,3 +7,5 @@
 
 ### For developers
 [[DICOM dictionary generation]]
+
+### Successful integrations
