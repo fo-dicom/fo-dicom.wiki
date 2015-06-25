@@ -1,0 +1,1 @@
+Copyright (c) 2012-2015 fo-dicom contributors.
