@@ -7,3 +7,4 @@
 [[DICOM dictionary generation]]
 
 ### Successful integrations
+...
