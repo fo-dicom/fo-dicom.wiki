@@ -3,6 +3,8 @@
 ### For end users
 [[NuGet installation notes]]
 
+[[Logging configuration]]
+
 ### For developers
 [[DICOM dictionary generation]]
 
