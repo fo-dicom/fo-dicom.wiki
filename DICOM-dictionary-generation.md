@@ -24,7 +24,7 @@ The following *Docbook XML* documents of the DICOM standard are used in the code
 By default, these documents are accessed directly from the web during the code/document generation. However, it is possible to perform generation from local copies of the XML document as well, see debugging instructions below.
 
 ## Generating tags and UIDs for new standard publication
-The generated files in the current version of *fo-dicom* are associated with version **2015b** of the DICOM Standard.
+The generated files in version 1.1.0 of *fo-dicom* are associated with version **2015b** of the DICOM Standard.
 
 To generate new files for an updated version of the standard, follow these steps:
 
