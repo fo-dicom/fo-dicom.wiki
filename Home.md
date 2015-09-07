@@ -5,6 +5,8 @@
 
 [[Logging configuration]]
 
+[[LUT application]]
+
 ### For developers
 [[DICOM dictionary generation]]
 
