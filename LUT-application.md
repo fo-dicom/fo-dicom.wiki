@@ -33,6 +33,6 @@ To override this selection upon rendering, for example using a color table loade
       return new PrecalculatedLUT(composite, options.BitDepth.MinimumValue, options.BitDepth.MaximumValue);
     }
 
-Creating a composite LUT using a non-monochrome color table such as the "green-fire-blue" color scheme and rendering the same image via the `ImageGraphic.RenderImage(ILUT)` method would instead yield the following result:
+Creating a composite LUT using a non-monochrome color table such as the "green-fire-blue" color scheme and rendering the same image via the `ImageGraphic.RenderImage(ILUT)` method would then yield the following result:
 
 ![greenfireblue](https://cloud.githubusercontent.com/assets/6515030/9714016/7e9a4ae2-5555-11e5-9b46-7fcf75c315c1.jpg)
