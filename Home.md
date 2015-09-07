@@ -10,5 +10,7 @@
 ### For developers
 [[DICOM dictionary generation]]
 
+[[File and directory I/O operations]]
+
 ### Successful integrations
 ...
