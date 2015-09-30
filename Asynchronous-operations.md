@@ -2,7 +2,7 @@
 
 There is ongoing work (issue [#65](https://github.com/fo-dicom/fo-dicom/issues/65)) to implement the `async`/`await` pattern (or [Task-based Asynchronous Pattern, TAP](https://msdn.microsoft.com/en-us/library/hh873175.aspx)) in *fo-dicom*.
 
-Right now, the public API has been extended with the following methods for reading and writing DICOM files and directories:
+Right now, the public API is extended with the following methods for reading and writing DICOM files and directories:
 
     DicomFile:
 
