@@ -23,4 +23,8 @@ To read a DICOM file asynchronously with this updated API, you can now make the 
 
     var dicomFile = await DicomFile.OpenAsync("some file name");
 
+To save an existing file:
+
+    await dicomFile.SaveAsync("some other file name");
+
 The legacy approach using `Begin` and `End` constructs ([Asynchronous Programming Model, APM](https://msdn.microsoft.com/en-us/library/ms228963.aspx)) is still maintained in the public API, but where applicable these methods have been transformed into *extension methods*. The *APM* methods have been declared `[Obsolete]` and may eventually be removed entirely from the *fo-dicom* project.
