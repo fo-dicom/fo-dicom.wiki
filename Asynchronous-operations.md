@@ -4,18 +4,20 @@ There is ongoing work (issue [#65](https://github.com/fo-dicom/fo-dicom/issues/6
 
 Right now, the public API is extended with the following methods for reading and writing DICOM files and directories:
 
-    DicomFile:
+    DicomFile
+    {
+      Task SaveAsync(string fileName)
+      static Task<DicomFile> OpenAsync(string fileName)
+      static Task<DicomFile> OpenAsync(string fileName, Encoding fallbackEncoding)
+      static Task<DicomFile> OpenAsync(Stream stream)
+      static Task<DicomFile> OpenAsync(Stream stream, Encoding fallbackEncoding)
+    }
 
-    Task SaveAsync(string fileName)
-    static Task<DicomFile> OpenAsync(string fileName)
-    static Task<DicomFile> OpenAsync(string fileName, Encoding fallbackEncoding)
-    static Task<DicomFile> OpenAsync(Stream stream)
-    static Task<DicomFile> OpenAsync(Stream stream, Encoding fallbackEncoding)
-
-    DicomDirectory:
-
-    static Task<DicomDirectory> OpenAsync(string fileName)
-    static Task<DicomDirectory> OpenAsync(string fileName, Encoding fallbackEncoding)
+    DicomDirectory
+    {
+      static Task<DicomDirectory> OpenAsync(string fileName)
+      static Task<DicomDirectory> OpenAsync(string fileName, Encoding fallbackEncoding)
+    }
 
 To read a DICOM file asynchronously with this updated API, you can now make the call:
 
