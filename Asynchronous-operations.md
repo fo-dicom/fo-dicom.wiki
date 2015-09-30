@@ -1,4 +1,4 @@
-**_NOTE!_ The API described here is work-in-progress and is currently only available from the _development* branch. It is _not_ included in any NuGet release.**
+**_NOTE!_ The API described here is work-in-progress and is currently only available from the _development_ branch. It is _not_ included in any NuGet release.**
 
 There is ongoing work (issue [#65](https://github.com/fo-dicom/fo-dicom/issues/65)) to implement the `async`/`await` pattern (or [Task-based Asynchronous Pattern, TAP](https://msdn.microsoft.com/en-us/library/hh873175.aspx)) in *fo-dicom*.
 
