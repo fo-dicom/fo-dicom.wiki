@@ -1,6 +1,6 @@
-<table style="width: 100%">
+<table style="width: 100%" border="0">
 <tr>
-<td>
+<td style="width:90%">
 The *fo-dicom* wiki. Copyright (c) 2012-2015 fo-dicom contributors.
 </td>
 <td style="width: 10%">
