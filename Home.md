@@ -5,6 +5,8 @@
 
 [[Logging configuration]]
 
+[[Image rendering]]
+
 [[LUT application]]
 
 [[Asynchronous operations]]
