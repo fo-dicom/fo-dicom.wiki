@@ -5,11 +5,13 @@
 
 [[Logging configuration]]
 
+[[Asynchronous operations]]
+
+[[Adding private tags to dictionary]]
+
 [[Image rendering]]
 
 [[LUT application]]
-
-[[Asynchronous operations]]
 
 ### For developers
 [[DICOM dictionary generation]]
