@@ -4,7 +4,7 @@
 <img src="https://lh3.googleusercontent.com/-Fq3nigRUo7U/VfaIPuJMjfI/AAAAAAAAALo/7oaLrrTBhnw/s1600/Fellow%2BOak%2BSquare%2BTransp.png" alt="fo-dicom logo" height="32"/>
 </td>
 <td>
-The *fo-dicom* wiki. Copyright (c) 2012-2015 fo-dicom contributors.
+The <i>fo-dicom</i> wiki. Copyright (c) 2012-2015 fo-dicom contributors.
 </td>
 </tr>
 </table>
