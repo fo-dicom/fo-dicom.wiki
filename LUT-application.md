@@ -1,7 +1,7 @@
 For grayscale images, *fo-dicom* by default applies the rendering options available in the DICOM dataset when rendering the actual image with `DicomImage.RenderImage`. By default, the rendering options identifies whether the colors should be displayed using the `Monochrome1` or `Monochrome2` color tables. To override this color scheme, the following workarounds are available.
 
-### Current (*development* branch, not yet on NuGet)
-Starting with commit [fe1a5dd](https://github.com/fo-dicom/fo-dicom/commit/fe1a5ddc0509c587b204f342f728e5be101461a5), the `Color32[]` property `GrayscaleColorMap` has been added to the `DicomImage` class. By default, the color map is selected based on the Photometric Interpretation of the associated dataset (Monochrome 1 or 2), but it can be set to any 256 item `Color32` array prior to rendering the image.
+### fo-dicom 2.0.0 and later
+The `Color32[]` property `GrayscaleColorMap` has been added to the `DicomImage` class in *fo-dicom* version 2.0. By default, the color map is selected based on the Photometric Interpretation of the associated dataset (Monochrome 1 or 2), but it can be set to any 256 item `Color32` array prior to rendering the image.
 
 Example of applying arbitrary color map and then render image:
 
