@@ -1,4 +1,4 @@
-**NOTE! This image rendering API applies to the upcoming version 2.0 of _fo-dicom_ only.**
+**NOTE! This image rendering API applies to version 2.0.0 and later of _fo-dicom_.**
 
 We have implemented an image abstraction layer that facilitates the adoption of *fo-dicom* image rendering functionality to various platforms.
 
@@ -24,17 +24,17 @@ In the current implementation, the *Windows Forms* implementation is selected by
 
 To encompass the introduction of `IImage`, the public API has been changed as follows:
 
-```IGraphic {```
-```IImage RenderImage(ILUT lut);```
-~~```System.Drawing.Image RenderImage(ILUT lut);```~~
-~~```System.Windows.Media.Imaging.BitmapSource RenderImageSource(ILUT lut);```~~
-``` } ```
+```IGraphic {```<br />
+```IImage RenderImage(ILUT lut);```<br />
+~~```System.Drawing.Image RenderImage(ILUT lut);```~~<br />
+~~```System.Windows.Media.Imaging.BitmapSource RenderImageSource(ILUT lut);```~~<br />
+``` } ```<br />
 
-```DicomImage {```
-```IImage RenderImage(int frame = 0);```
-~~```System.Drawing.Image RenderImage(int frame = 0);```~~
-~~```System.Windows.Media.ImageSource RenderImageSource(int frame = 0);```~~
-``` } ```
+```DicomImage {```<br />
+```IImage RenderImage(int frame = 0);```<br />
+~~```System.Drawing.Image RenderImage(int frame = 0);```~~<br />
+~~```System.Windows.Media.ImageSource RenderImageSource(int frame = 0);```~~<br />
+``` } ```<br />
 
 The direct (and only practical) consequence of these changes to the public API is that to get the real image object, it will be necessary to use the `As<T>()` "cast operator".
 
