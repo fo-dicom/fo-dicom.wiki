@@ -2,7 +2,7 @@
 
 We have implemented an image abstraction layer that facilitates the adoption of *fo-dicom* image rendering functionality to various platforms.
 
-We have introduced an interface `IImage` to represent an image object. This interface has been implemented for `System.Drawing.Image` (`WinFormsImage`) and `System.Windows.Media.Imaging.WriteableBitmap` (`WPFImage`), but is intended to be implemented for the relevant image types on any platform that we target in the future (`WriteableBitmap` on the *Universal Windows Platform*, `CGImage` on *iOS*, `Bitmap` on *Android* etc.).
+We have introduced an interface `IImage` to represent an image object. This interface has been implemented for `System.Drawing.Image` (`WinFormsImage`) and `System.Windows.Media.Imaging.WriteableBitmap` (`WPFImage`) on .NET as well as for the relevant image types on the other platforms that *fo-dicom* target (`WriteableBitmap` on the *Universal Windows Platform*, `CGImage` on *iOS*, `Bitmap` on *Android* etc.).
 
 The `IImage` interface is minimal; its only operational method is `DrawGraphics`, which is used to draw image layers when rendering a `CompositeGraphic`. 
 
@@ -12,15 +12,9 @@ For consumers of `IImage` on different platforms, the most important interface m
 
 which allows you to cast the `IImage` object to the real image type on whatever platform you are targeting!
 
-Which `IImage` implementation to use is determined in the new `ImageManager` class (compare with `LogManager` and the recently added `IOManager`). To select *Windows Forms* based imaging:
-
-    ImageManager.SetImplementation(WinFormsImageManager.Instance);
-
-To select *WPF* based imaging:
+Which `IImage` implementation to use is determined in the new `ImageManager` class (compare with `LogManager` and the recently added `IOManager`). On :NET, with two image manager implementations, *Windows Forms* based imaging is selected by default. To select *WPF* based imaging, call:
 
     ImageManager.SetImplementation(WPFImageManager.Instance);
-
-In the current implementation, the *Windows Forms* implementation is selected by default.
 
 To encompass the introduction of `IImage`, the public API has been changed as follows:
 
@@ -50,14 +44,34 @@ With these changes, it is now completely possible to maintain for example the `D
 
 ### Platform specifics
 
+#### .NET
+There are convenience extension methods for obtaining `Bitmap` and `WriteableBitmap` objects, that circumvent the use of `IImage.As<>`:
+
+    IImage.AsBitmap();
+    IImage.AsWriteableBitmap();
+
 #### iOS
 On *iOS*, an `IImage` object can be cast, using the `As<>()` method, to `CGImage`, `UIImage` and `CIImage`.
+
+There are convenience extension methods for obtaining different iOS image objects, that circumvent the use of `IImage.As<>`:
+
+    IImage.AsCGImage();
+    IImage.AsCIImage();
+    IImage.AsUIImage();
 
 #### Android
 On *Android*, an `IImage` object can be cast, using the `As<>()` method, to `Android.Graphics.Bitmap`.
 
+There is a convenience extension method for obtaining `Android.Graphics.Bitmap` objects, that circumvent the use of `IImage.As<>`:
+
+    IImage.AsBitmap();
+
 #### Universal Windows Platform
 On the *Universal Windows Platform*, an `IImage` object can be cast, using the `As<>()` method, to `WriteableBitmap` or any of its superclasses, i.e. `BitmapSource` or `ImageSource`.
+
+There is a convenience extension method for obtaining `WriteableBitmap` objects, that circumvent the use of `IImage.As<>`:
+
+    IImage.AsWriteableBitmap();
 
 #### Mono
 On *Mono*, the `WinFormsImageManager` is re-used, meaning that the `IImage` object can be cast to `Bitmap` or its superclass `Image`.
