@@ -1,4 +1,4 @@
-**Currently applies to _development_ branch only!**
+**Applies to _fo-dicom_ version 2.0.0 and later.**
 
 For portability reasons the file and directory I/O operations are now interface-based. In the regular code, instead of calling methods e.g. from `System.IO.File`, `System.IO.DirectoryInfo`, `System.IO.Path`, all these operations are accessed via `Dicom.IO.IOManager`.
 
