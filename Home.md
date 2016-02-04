@@ -14,6 +14,8 @@
 [[LUT application]]
 
 ### For developers
+[[Build notes]]
+
 [[DICOM dictionary generation]]
 
 [[File and directory I/O operations]]
