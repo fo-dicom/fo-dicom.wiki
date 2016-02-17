@@ -14,6 +14,8 @@
 [[LUT application]]
 
 ### For developers
+[[Priorities]]
+
 [[Build notes]]
 
 [[DICOM dictionary generation]]
