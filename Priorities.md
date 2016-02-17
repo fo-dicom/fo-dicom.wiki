@@ -1,3 +1,3 @@
 #### *fo-dicom* 2.1 development prioritization survey
 
-<img src="https://lh3.googleusercontent.com/proxy/DzoDkA2wwHGKnThzfNagjXQT7Gr5a5aRspLt16YY7Jh0-YZx6TLS3bRi59SEkude9B6TyeSzF3aXEeEs7BaGE94HG8IdJbXGQ5rktfbJ=w5000-h5000" height="400"/>
+<img src="https://lh3.googleusercontent.com/proxy/DzoDkA2wwHGKnThzfNagjXQT7Gr5a5aRspLt16YY7Jh0-YZx6TLS3bRi59SEkude9B6TyeSzF3aXEeEs7BaGE94HG8IdJbXGQ5rktfbJ=w5000-h5000" height="300"/>
