@@ -4,6 +4,7 @@
 
 ##### Completed
 [#182](https://github.com/fo-dicom/fo-dicom/issues/182)
+[#173](https://github.com/fo-dicom/fo-dicom/issues/173)
 
 ##### In Progress
-[#173](https://github.com/fo-dicom/fo-dicom/issues/173)
+
