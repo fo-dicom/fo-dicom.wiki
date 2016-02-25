@@ -22,5 +22,7 @@
 
 [[File and directory I/O operations]]
 
+[[Implementing new Value Representation]]
+
 ### Successful integrations
 ...
