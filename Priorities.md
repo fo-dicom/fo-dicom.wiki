@@ -6,6 +6,6 @@
 [#182](https://github.com/fo-dicom/fo-dicom/issues/182)
 [#173](https://github.com/fo-dicom/fo-dicom/issues/173)
 [#181](https://github.com/fo-dicom/fo-dicom/issues/181)
+[#191](https://github.com/fo-dicom/fo-dicom/issues/191)
 
 ##### In Progress
-[#191](https://github.com/fo-dicom/fo-dicom/issues/191)
