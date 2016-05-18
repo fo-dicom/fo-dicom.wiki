@@ -75,3 +75,10 @@ There is a convenience extension method for obtaining `WriteableBitmap` objects,
 
 #### Mono
 On *Mono*, the `WinFormsImageManager` is re-used, meaning that the `IImage` object can be cast to `Bitmap` or its superclass `Image`.
+
+#### Unity
+On *Unity*, an `IImage` object can be cast, using the `As<>()` method, to `Texture2D`.
+
+There is a convenience extension method for obtaining `Texture2D` objects, that circumvent the use of `IImage.As<>`:
+
+    IImage.AsTexture2D();
