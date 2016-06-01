@@ -15,9 +15,9 @@
 
 [[LUT application]]
 
-[[Unity]]
-
 [[Assembly binding redirect]]
+
+[[Unity]]
 
 ### For developers
 [[Priorities]]
