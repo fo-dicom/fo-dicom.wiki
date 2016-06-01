@@ -3,13 +3,6 @@ When deploying *fo-dicom*, the C/C++ based "native" codec libraries can only be 
 
 For releases after 2.0.2, Visual C++ 2015 redistributables are required. If necessary, these can be downloaded from [here](https://www.microsoft.com/en-us/download/details.aspx?id=51682).
 
-### Native codecs on .NET
-When installing *fo-dicom* via *NuGet*, a build script *fo-dicom.targets* is inserted into the Visual Studio project. This build script is responsible for fetching the _Dicom.Native*.dll_ associated with the current build architecture to the build output (*/bin*) folder.
-
-The fetch procedure only works if the build architecture of the **project** is set to either *x86* (fetches *Dicom.Native.dll*) or *x64* (fetches *Dicom.Native64.dll*), otherwise you will be prompted in the build log to select an appropriate build architecture.
-
-This means that, when installing via *NuGet*, you will be able to sufficiently build your *fo-dicom* referencing application or class library even in the *Any CPU* architecture setting, but you will not be able to access the native codecs since these libraries will not be copied to the build output folder. To sufficiently access the native codecs via your application, please make sure that the project build architecture is set to *x86* or *x64*.
-
 ### Assembly binding redirect
 After updating the *fo-dicom* package via *NuGet* in for example your web application, you may encounter a reflection type load exception where the loader error property of that exception indicates that:
 > Dicom.dll version 1.0.0.xx couldn't be found.
