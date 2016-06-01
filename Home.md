@@ -3,6 +3,8 @@
 ### For end users
 [[NuGet installation notes]]
 
+[[Native codecs on .NET]]
+
 [[Logging configuration]]
 
 [[Asynchronous operations]]
