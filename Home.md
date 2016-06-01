@@ -1,7 +1,7 @@
 ## Contents
 
 ### For end users
-[[NuGet installation notes]]
+[[Prerequisites]]
 
 [[Native codecs on .NET]]
 
@@ -16,6 +16,8 @@
 [[LUT application]]
 
 [[Unity]]
+
+[[Assembly binding redirect]]
 
 ### For developers
 [[Priorities]]
