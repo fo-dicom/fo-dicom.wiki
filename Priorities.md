@@ -7,7 +7,7 @@
 [#128 (3)](https://github.com/fo-dicom/fo-dicom/issues/128)  
 [#182 (4)](https://github.com/fo-dicom/fo-dicom/issues/182)  
 [#191 (6)](https://github.com/fo-dicom/fo-dicom/issues/191)  
+[#180 (8)](https://github.com/fo-dicom/fo-dicom/issues/180)  
 [#181 (9)](https://github.com/fo-dicom/fo-dicom/issues/181)  
 
 ##### In Progress
-[#180 (8)](https://github.com/fo-dicom/fo-dicom/issues/180)  
