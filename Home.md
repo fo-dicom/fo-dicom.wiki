@@ -42,4 +42,4 @@
 [[DICOM dictionary generation]]
 
 # External links
-[Create dicom dataset from secondary capture image](https://gist.github.com/mdubey82/4030263), contributed by **@mdubey82** 
+[Create dicom dataset from secondary capture image](https://gist.github.com/mdubey82/4030263), contributed by [@mdubey82*](https://github.com/mdubey82)
