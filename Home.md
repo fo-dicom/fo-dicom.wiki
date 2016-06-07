@@ -1,34 +1,45 @@
-## Contents
+# For end users
 
-### For end users
+#### Installation
 [[Prerequisites]]
 
 [[Native codecs on .NET]]
 
-[[Logging configuration]]
+[[Assembly binding redirect]]
 
+#### Workflow
 [[Asynchronous operations]]
 
+#### Data manipulation
 [[Adding private tags to dictionary]]
 
+#### Imaging
 [[Image rendering]]
+
+[[Raw pixel data]]
 
 [[LUT application]]
 
-[[Assembly binding redirect]]
+#### Logging
+[[Logging configuration]]
 
+#### Platforms
 [[Unity]]
 
-### For developers
+# For developers
+
+#### Roadmap
 [[Priorities]]
 
+#### Build
 [[Build notes]]
 
-[[DICOM dictionary generation]]
-
+#### Implementation issues
 [[File and directory I/O operations]]
 
 [[Implementing new Value Representation]]
 
-### Successful integrations
-...
+[[DICOM dictionary generation]]
+
+# External links
+[Create dicom dataset from secondary capture image](https://gist.github.com/mdubey82/4030263), contributed by **@mdubey82** 
