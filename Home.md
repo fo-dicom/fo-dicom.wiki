@@ -34,7 +34,7 @@
 #### Build
 [[Build notes]]
 
-#### Implementation issues
+#### Guidelines
 [[File and directory I/O operations]]
 
 [[Implementing new Value Representation]]
