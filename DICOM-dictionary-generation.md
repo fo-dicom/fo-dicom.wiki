@@ -24,16 +24,18 @@ The following *Docbook XML* documents of the DICOM standard are used in the code
 By default, these documents are accessed directly from the web during the code/document generation. However, it is possible to perform generation from local copies of the XML document as well, see debugging instructions below.
 
 ## Generating tags and UIDs for new standard publication
-**NOTE! This procedure is currently invalid due to move of all core files to the *DICOM.Shared* project.**
-
 To generate new files for an updated version of the standard, follow these steps:
 
-1. Open the DICOM solution in Visual Studio.
-2. In the *Solution Explorer* window, right-click on *Dictionaries/DICOM Dictionary.tt* in the *DICOM* project, and in the context menu, select "Run Custom Tool". Depending on the capacity of your internet connection, this action will take a while since the latest *Docbook* documents will be fetched from the web during T4 document generation. GUI will likely freeze during this process.
-3. When code generation is complete for the first *.tt* file, perform the same procedure for files *DicomTagGenerated.tt* and *DicomUIDGenerated.tt*.
-4. Finally, the *Dictionaries/DICOM Dictionary.xml* needs to be manually compressed to an archive in the *gzip* format. One archiver capable of handling the *gzip* format is [7-zip](http://7-zip.org/). Compress the dictionary file to an archive with the name *DICOM Dictionary.xml.gz* to replace the old copy of the *gzip*ped file in the *Dictionaries* directory.
+1. Open a command prompt and `cd` to the *DICOM/Dictionaries* sub-folder.
+2. Locate the *TextTransform.exe* utility (e.g. in *C:\Program Files (x86)\Common Files\Microsoft Shared\TextTemplating\14.0*) and run the following command:  
+`"C:\Program Files (x86)\Common Files\Microsoft Shared\TextTemplating\14.0\TextTransform" "DICOM Dictionary.tt"`  
+Depending on the capacity of your internet connection, this action will take a while since the latest *Docbook* documents will be fetched from the web during T4 document generation.
+3. When code generation is complete for the *DICOM Dictionary.tt* file, `cd` to the `DICOM` sub-folder and perform the same procedure for files *DicomTagGenerated.tt* and *DicomUIDGenerated.tt*.
+4. Finally, the *Dictionaries/DICOM Dictionary.xml* needs to be manually compressed to an archive in the *gzip* format. One archiver capable of handling the *gzip* format is [7-zip](http://7-zip.org/). Compress the dictionary file to an archive with the name *DICOMDictionary.xml.gz* (no white spaces in the file name) to replace the old copy of the *gzip*ped file in the *Dictionaries* directory.
 
 ## Debugging
+NOTE! Recently the DICOM core code files were placed in the shared files project *DICOM.Shared*. T4 generation cannot be performed on files in a shared project. To perform T4 debugging, first create a temporary (C# class library) project containing at least the *.tt* and *.t4* files.
+
 During debugging, it is convenient to read from local copies of the DICOM *Docbook* XML documents. There is support for such a workflow in the *T4/dictionarymethods.t4* file, which automatically applies to the three *.tt* T4 template files.
 
 First, download the latest copies of the three *Docbook* XML documents of interest, and place the copies in the *T4* folder. Next, change the first line in the *T4/dictionarymethods.t4* file to the following:
