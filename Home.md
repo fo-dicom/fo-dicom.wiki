@@ -43,3 +43,6 @@
 
 # External links
 [Create dicom dataset from secondary capture image](https://gist.github.com/mdubey82/4030263), contributed by [@mdubey82](https://github.com/mdubey82)
+
+#Showcases
+[The Body VR Anatomy Viewer](https://www.youtube.com/watch?v=JVuEmW9uAYs), Unity application based on *fo-dicom*.
