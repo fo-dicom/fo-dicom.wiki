@@ -13,7 +13,7 @@
 
 ##### Won't fix
 [#127 (3)](https://github.com/fo-dicom/fo-dicom/issues/127) Covered by third-party project [DICOMcloud](https://github.com/Zaid-Safadi/DICOMcloud)  
-[#188 (11)](https://github.com/fo-dicom/fo-dicom/issues/188) Out-of-scope, use dedicated medical image processing libraries such as [ITK](https://itk.org/)/[VTK](http://www.vtk.org/) for these purposes  
+[#188 (11)](https://github.com/fo-dicom/fo-dicom/issues/188) Out-of-scope, use dedicated medical image processing libraries such as [ITK](https://itk.org/)/[VTK](http://www.vtk.org/)  
 
 ##### Remaining from last prioritization
 [#162 (5)](https://github.com/fo-dicom/fo-dicom/issues/162)  
