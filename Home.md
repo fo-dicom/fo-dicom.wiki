@@ -1,3 +1,7 @@
+# Announcements
+
+[[Latest release]]
+
 # For end users
 
 #### Installation
