@@ -18,6 +18,8 @@
 [[Adding private tags to dictionary]]
 
 #### Imaging
+[[Supported Transfer Syntaxes]]
+
 [[Image rendering]]
 
 [[Raw pixel data]]
