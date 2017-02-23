@@ -1,5 +1,5 @@
-Name | UID | Desktop(1) | Universal(2) | .NETCore | Android | &nbsp;iOS&nbsp; | Mono | Unity
---- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---:
+Name | UID | Desktop(1) | Universal(2) | .NETCore | Android | &nbsp;iOS&nbsp; | Mono | Unity | Name
+--- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | ---
 Implicit VR Little Endian (3) | 1.2.840.10008.1.2 | ✔️  | ✔️  | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | Implicit VR Little Endian
 Explicit VR Little Endian | 1.2.840.10008.1.2.1 | ✔️  | ✔️  | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | Explicit VR Little Endian
 Deflated Explicit VR Little Endian | 1.2.840.10008.1.2.1.99 | ✔️  | ✔️  | ✔️ | ✔️ | ✔️ | ✔️ |   | Deflated Explicit VR Little Endian
