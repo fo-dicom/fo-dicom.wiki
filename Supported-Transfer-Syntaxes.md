@@ -1,4 +1,4 @@
-Name | UID | Desktop (1) | UWP (2) | .NET Core | Android | &nbsp;iOS&nbsp; | Mono | Unity | Name
+Name | UID | Desktop&nbsp;(1) | Universal&nbsp;(2) | .NET&nbsp;Core | Android | &nbsp;iOS&nbsp; | Mono | Unity | Name
 --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | ---
 Implicit VR Little Endian (3) | 1.2.840.10008.1.2 | ✔️  | ✔️  | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | Implicit VR Little Endian
 Explicit VR Little Endian | 1.2.840.10008.1.2.1 | ✔️  | ✔️  | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | Explicit VR Little Endian
@@ -15,7 +15,7 @@ JPEG 2000 Image Compression | 1.2.840.10008.1.2.4.91 | ✔️  | ✔️ | 8&#820
 RLE Lossless | 1.2.840.10008.1.2.5 | ✔️  | ✔️  | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | RLE Lossless
 
 (1) *.NET Framework* package  
-(2) *Universal Windows Platform*, UWP, package  
+(2) *Universal Windows Platform* (UWP), Windows 10 package  
 (3) Default Transfer Syntax for DICOM  
 (4) Default Transfer Syntax for Lossy JPEG 8-bit Image Compression  
 (5) Default Transfer Syntax for Lossy JPEG 12-bit Image Compression (Process 4 only)  
