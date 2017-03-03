@@ -33,6 +33,8 @@ Located at [https://fo-dicom.github.io/](https://fo-dicom.github.io/)
 [[Logging configuration]]
 
 #### Platforms
+[[Universal Windows Platform and .NET Native]]
+
 [[Unity]]
 
 # For developers
