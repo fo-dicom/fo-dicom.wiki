@@ -1,3 +1,12 @@
+# 3.0.1
+
+On March 5, 2017, *fo-dicom* 3.0.1 was officially released!
+
+3.0.1 is a pure bug fix release, with the following fixes:
+
+* YBR_FULL, YBR_FULL_422 and YBR_PARTIAL_422 JPEG encoded images are now correctly decoded, and
+* Building *fo-dicom* based *Universal Windows Platform* applications with .NET Native tool chain is now enabled, making it possible to upload *fo-dicom* UWP applications to the Windows Store.
+
 # 3.0.0
 
 On February 15, 2017, *fo-dicom* version 3.0.0 was officially released!
