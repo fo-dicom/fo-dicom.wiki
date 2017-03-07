@@ -1,4 +1,4 @@
-#### *Applies to version 3.0.0 and earlier*
+#### *Issue is resolved in version 3.0.1. This workaround applies to version 3.0.0 and earlier*
 Due to issues in the Microsoft .NET Native build tools, the *fo-dicom* class library is not fully Windows Runtime compatible, and therefore cannot be built with the .NET Native tool chain enabled in *Universal Windows Platform* applications.
 
 Typically, the *Compile with .NET Native tool chain* checkbox is checked in Release mode for UWP applications, and it is also a requirement for uploading a UWP application to *Windows Store* that the application is built with the .NET Native tool chain.
