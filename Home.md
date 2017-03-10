@@ -45,6 +45,8 @@ Located at [https://fo-dicom.github.io/](https://fo-dicom.github.io/)
 #### Build
 [[Build notes]]
 
+[[NuGet packaging]]
+
 #### Guidelines
 [[File and directory I/O operations]]
 
