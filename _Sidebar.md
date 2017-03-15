@@ -1,4 +1,4 @@
-######_fo-dicom_ resources
+###### _fo-dicom_ resources
 
 [![Join the chat at https://gitter.im/fo-dicom/fo-dicom](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/fo-dicom/fo-dicom?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)  
 [![Google Groups](https://img.shields.io/badge/Google-Groups-blue.svg)](https://groups.google.com/forum/#!forum/fo-dicom)  
