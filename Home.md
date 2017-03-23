@@ -3,7 +3,7 @@ Located at [https://fo-dicom.github.io/](https://fo-dicom.github.io/)
 
 # Announcements
 
-[[Latest release]]
+[[Releases]]
 
 # For end users
 
