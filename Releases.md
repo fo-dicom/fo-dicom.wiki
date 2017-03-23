@@ -29,9 +29,10 @@ It has been a year in the making, and contains quite a lot of platform support, 
 
 See [change log](https://github.com/fo-dicom/fo-dicom/blob/3.0/ChangeLog.md) for all details.
 
-There are a few breaking changes in the API since version 2.0.x, most notably
+There are a few **breaking changes** in the API since version 2.0.x, most notably
 
 * `ChangeTransferSyntax` methods have been renamed to `Clone`
+* `DicomDataset.Get<T>(DicomTag, int n = 0)` now throws if `T` is the specified tag is existing but empty. The exception is when `T` is an array (e.g. `T = string[]`), then an empty array is returned. Another workaround is to explicitly use either of the default value overload of `Get`, i.e. `DicomDataset.Get<T>(DicomTag, T defaultValue)` or `DicomDataset.Get<T>(DicomTag, int n, T defaultValue)` where `n` is the multivalue index.
 * `DicomDataset.Add` now performs pure add; if the specified tag already exists in the dataset, the method will throw. To add a potentially already existing tag to the dataset, use `DicomDataset.AddOrUpdate`.
 * `DicomServer<T>` constructor is declared obsolete; use `DicomServer.Create<T>` to instantiate a DICOM server object
 
