@@ -57,7 +57,7 @@ Located at [https://fo-dicom.github.io/](https://fo-dicom.github.io/)
 # External links
 [Create dicom dataset from secondary capture image](https://gist.github.com/mdubey82/4030263), contributed by [@mdubey82](https://github.com/mdubey82)
 
-#Showcases
+# Showcases
 [The Body VR Anatomy Viewer](https://www.youtube.com/watch?v=JVuEmW9uAYs), Unity application based on *fo-dicom*.
 
 [DocDo](https://www.docdo.com.br/v3/index.php?lang=en), Unity based online tool for 3D virtual reconstruction
