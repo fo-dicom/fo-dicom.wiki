@@ -1,3 +1,19 @@
+# 3.0.2
+
+On April 21, 2017 *fo-dicom* 3.0.2 was officially released.
+
+3.0.2 is a bug fix release containing e.g. the following fixes and enhancements:
+
+* Improved memory consumption in DICOM server
+* Improved exception handling in DICOM server
+* DICOM client will not try to send if connection is closed
+* Fixes in message handling
+* DICOMDIR creation can handle anonymized files
+* Improvements in JSON serialization of private tags
+* Corrections in rendering of YBR_FULL_422 and YBR_PARTIAL_422 images
+
+The complete list of changes can be found [here](https://github.com/fo-dicom/fo-dicom/blob/3.0/ChangeLog.md#v302-4212017).
+
 # 3.0.1
 
 On March 5, 2017, *fo-dicom* 3.0.1 was officially released!
