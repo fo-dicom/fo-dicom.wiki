@@ -12,9 +12,9 @@ Call | Result
 `ds.Get<DicomCodeString>(ImageType)`| `DicomCodeString` [ "ORIGINAL", "PRIMARY", "AXIAL" ]
  | 
 **DA, Date** | 
-`ds.Get<string>(StudyDate)` | "19990505"
-`ds.Get<DateTime>(StudyDate)` | `DateTime` May 5, 1999
-`ds.Get<DicomDate>(StudyDate)` | `DicomDate` May 5, 1999
+`ds.Get<string>(StudyDate)` | "19990509"
+`ds.Get<DateTime>(StudyDate)` | `DateTime` May 9, 1999
+`ds.Get<DicomDate>(StudyDate)` | `DicomDate` May 9, 1999
  | 
 **DS, Decimal String** | 
 `ds.Get<string>(ImageOrientationPatient, -1)` | "1\0\0\0\1\0"
