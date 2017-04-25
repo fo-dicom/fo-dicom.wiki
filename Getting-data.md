@@ -7,6 +7,7 @@ Call | Result
 **CS, Code String** | 
 `ds.Get<string>(ImageType, -1)` | "ORIGINAL\PRIMARY\AXIAL"
 `ds.Get<string>(ImageType)`| "ORIGINAL"
+`ds.Get<string>(ImageType, 0)`| "ORIGINAL"
 `ds.Get<string>(ImageType, 2)`| "AXIAL"
 `ds.Get<string[]>(ImageType)`| { "ORIGINAL", "PRIMARY", "AXIAL" }
 `ds.Get<DicomCodeString>(ImageType)`| `DicomCodeString` [ "ORIGINAL", "PRIMARY", "AXIAL" ]
@@ -17,11 +18,21 @@ Call | Result
 `ds.Get<DicomDate>(StudyDate)` | `DicomDate` May 9, 1999
  | 
 **DS, Decimal String** | 
-`ds.Get<string>(ImageOrientationPatient, -1)` | "1\0\0\0\1\0"
-`ds.Get<float>(ImageOrientationPatient)`| 1
-`ds.Get<double>(ImageOrientationPatient, 2)`| 0
-`ds.Get<decimal[]>(ImageOrientationPatient)`| { 1, 0, 0, 0, 1, 0 }
-`ds.Get<DicomDecimalString>(ImageOrientationPatient)`| `DicomDecimalString` [ 1, 0, 0, 0, 1, 0 ]
+`ds.Get<string>(ImagePositionPatient, -1)` | "0.5\-3.5\4.25"
+`ds.Get<float>(ImagePositionPatient)`| 0.5
+`ds.Get<float>(ImagePositionPatient, 0)`| 0.5
+`ds.Get<double>(ImagePositionPatient, 2)`| 4.25
+`ds.Get<decimal[]>(ImagePositionPatient)`| { 0.5, -3.5, 4.25 }
+`ds.Get<DicomDecimalString>(ImagePositionPatient)`| `DicomDecimalString` [ 0.5, -3.5, 4.25 ]
+ | 
+**SS, SignedShort** | 
+`ds.Get<short[]>(OverlayOrigin)` | { 1, -2 }
+`ds.Get<short>(OverlayOrigin)` | 1
+`ds.Get<short>(OverlayOrigin, 0)` | 1
+`ds.Get<long>(OverlayOrigin, 1)` | -2
+`ds.Get<string>(OverlayOrigin, 1)` | "-2"
+`ds.Get<string[]>(OverlayOrigin)` | { "1", "-2" }
+`ds.Get<DicomSignedShort>(OverlayOrigin)` | `DicomSignedShort` [ 1, -2 ]
  | 
 **TM, Time** | 
 `ds.Get<string>(StudyTime)` | "105234.530000"
