@@ -18,6 +18,8 @@ Located at [https://fo-dicom.github.io/](https://fo-dicom.github.io/)
 [[Asynchronous operations]]
 
 #### Data manipulation
+[[Getting data]]
+
 [[Adding private tags to dictionary]]
 
 #### Imaging
