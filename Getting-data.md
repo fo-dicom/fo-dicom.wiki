@@ -1,3 +1,4 @@
+    // Given these prerequisites, DicomDataset.Get<T> yields results as follows:
     using static Dicom.DicomTag;
     var ds = DicomFile.Open(fileName).Dataset;
 
@@ -18,7 +19,7 @@ Call | Result
 `ds.Get<DicomDate>(StudyDate)` | `DicomDate` May 9, 1999
  | 
 **DS, Decimal String** | 
-`ds.Get<string>(ImagePositionPatient, -1)` | "0.5\-3.5\4.25"
+`ds.Get<string>(ImagePositionPatient, -1)` | "0.5\\-3.5\4.25"
 `ds.Get<float>(ImagePositionPatient)`| 0.5
 `ds.Get<float>(ImagePositionPatient, 0)`| 0.5
 `ds.Get<double>(ImagePositionPatient, 2)`| 4.25
