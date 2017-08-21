@@ -60,6 +60,8 @@ Located at [https://fo-dicom.github.io/](https://fo-dicom.github.io/)
 [Create dicom dataset from secondary capture image](https://gist.github.com/mdubey82/4030263), contributed by [@mdubey82](https://github.com/mdubey82)
 
 # Showcases
+[DICOMcloud](https://github.com/DICOMcloud/DICOMcloud), Azure friendly DICOMweb Part 13 .NET server with QIDO-RS, WADO-RS, STOW-RS and WADO-URI RESTful implementations, developed by [Zaid Safadi](https://github.com/Zaid-Safadi).
+
 [The Body VR Anatomy Viewer](https://www.youtube.com/watch?v=JVuEmW9uAYs), Unity application based on *fo-dicom*.
 
 [DocDo](https://www.docdo.com.br/v3/index.php?lang=en), Unity based online tool for 3D virtual reconstruction
