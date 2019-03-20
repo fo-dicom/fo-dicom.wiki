@@ -10,6 +10,7 @@ The following T4 template files in the *DICOM* class library project are involve
 | ---- | --------- | -------|
 | T4/dictionarymethods.t4 |   | Contains common C# methods for parsing and code generation |
 | Dictionaries/DICOM Dictionary.tt | Dictionaries/DICOM Dictionary.xml | XML file listing detailed properties of the tags and UIDs |
+| DicomAnonymizerGenerated.tt | DicomAnonymizerGenerated.cs | Anonymizer profiles in the DICOM standard |
 | DicomTagGenerated.tt | DicomTagGenerated.cs | `DicomTag` objects for all tags in the DICOM standard |
 | DicomUIDGenerated.tt | DicomUIDGenerated.cs | `DicomUID`  objects for all unique identifiers in the DICOM standard |
 
@@ -30,7 +31,7 @@ To generate new files for an updated version of the standard, follow these steps
 2. Locate the *TextTransform.exe* utility (e.g. in *C:\Program Files (x86)\Common Files\Microsoft Shared\TextTemplating\14.0*) and run the following command:  
 `"C:\Program Files (x86)\Common Files\Microsoft Shared\TextTemplating\14.0\TextTransform" "DICOM Dictionary.tt"`  
 Depending on the capacity of your internet connection, this action will take a while since the latest *Docbook* documents will be fetched from the web during T4 document generation.
-3. When code generation is complete for the *DICOM Dictionary.tt* file, `cd` to the `DICOM` sub-folder and perform the same procedure for files *DicomTagGenerated.tt* and *DicomUIDGenerated.tt*.
+3. When code generation is complete for the *DICOM Dictionary.tt* file, `cd` to the `DICOM` sub-folder and perform the same procedure for files *DicomAnonymizerGenerated.tt*, *DicomTagGenerated.tt* and *DicomUIDGenerated.tt*.
 4. Finally, the *Dictionaries/DICOM Dictionary.xml* needs to be manually compressed to an archive in the *gzip* format. One archiver capable of handling the *gzip* format is [7-zip](http://7-zip.org/). Compress the dictionary file to an archive with the name *DICOMDictionary.xml.gz* (no white spaces in the file name) to replace the old copy of the *gzip*ped file in the *Dictionaries* directory.
 
 ## Debugging
