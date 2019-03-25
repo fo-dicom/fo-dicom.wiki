@@ -1,3 +1,29 @@
+# 4.0.1
+
+On March 13th, 2019 *fo-dicom* 4.0.1 was officially released.
+
+The list of changes and bugfixex contain the following:
+
+* Internally use Long instead of Int as offset when reading large files
+* DicomDirectory.AddFile returns a reference to the newly added patient-, study-, series- and instance-Record.
+* Add option to DicomFile.Open as parameter how to deal with large tags.
+* PixelData.GetMinMax now has 2 overloads, one that takes padding into account and one wihtout the padding parameter.
+* Fix detecting default windowing if a dataset contains several windows configurations.
+* Fix bug when rendering an image in .net core when it is both flipped in x and y direction.
+* Add property DicomUID.IsVolumeStorage.
+* Allow handling of custom Transfer Syntax.
+* Methods and classes for calculating image geometry like localizer lines are added.
+* Some fixes about network connection and socket handling after client connection.
+
+The complete list of changes can be found [here](https://github.com/fo-dicom/fo-dicom/blob/4.0/ChangeLog.md#v401-3132019)
+
+There are only few **breaking changes** from version 4.0.0 to version 4.0.1:
+
+* DicomUIDGenerator.GenerateDerivedFromUUID converted Guids incorrectly to the DICOM "2.25." + UUID format. This format is now default when generating new UIDs.
+* In class DicomDataset the methods TryGetValue, TryGetValues and TryGetSingleValue now return false instead of throwing exceptions.
+* DicomDataset.GetValues on empty element now returns an array with zero elements instead of throwing an exception.
+
+
 # 4.0.0
 
 On September 24th, 2018 *fo-dicom* 4.0.0 was officially released.
