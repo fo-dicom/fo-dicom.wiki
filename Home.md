@@ -31,10 +31,6 @@ Located at [https://fo-dicom.github.io/](https://fo-dicom.github.io/)
 
 [[LUT application]]
 
-#### Network
-
-[[Using client certificate]]
-
 #### Logging
 [[Logging configuration]]
 
