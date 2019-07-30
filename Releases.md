@@ -1,3 +1,32 @@
+# 4.0.2
+
+On July 30th, 2019 *fo-dicom* 4.0.2 was officially released.
+
+The list of changes and bugfixex contain the following:
+
+* A completely new DicomClient, under the namespace Dicom.Network.Client.DicomClient (beware of confusion with Dicom.Network.DicomClient!) 
+Redesigned architecture using state pattern, completely async from the very start, full and graceful cancellation support using CancellationToken, one DicomClient instance per DICOM server, 
+more hooks to react to the various states a DicomClient goes through. (e.g. when connecting, when lingering the association, etc.)
+* Add pure managed JpegLosses Decoder to DICOM.NetCore project.
+* Be more prudent when releasing association after the linger timeout.
+* Added Modality LUT Sequence and VOI LUT Sequence functionality when generating a DICOM Image.
+* Enable secure DICOM Tls 1.0, 1.1 and 1.2.
+* Set text encoding of Json to UTF-8, as defined in dicom standard F.2.
+* Fix bug when LUT was interpreted wrong for PALETTE COLOR images.
+* Fix bug so that the DicomClient waits for release of previous association before it opens a new one.
+* Fix bug when adding datasets to a DicomDirectory where some patientNames have trailing ^, then they were not recognized as one patient
+* Fix bug that linear windowing was wrong in corner cases.
+* Fix bug so that now Photometric Interpretation is updated on Transfer Syntax changes.
+* Fix bug that DicomOverlayData OriginX and OriginY were swapped.
+* Fix bug on handling Json deserializing of empty values.
+
+The complete list of changes can be found [here](https://github.com/fo-dicom/fo-dicom/blob/development/ChangeLog.md#v402-7302019)
+
+There is only one **breaking changes** from version 4.0.1 to version 4.0.2:
+
+* The content is validated when adding DICOM elements to DicomDataset. This validation is skipped when reading files or receiving data via network. It can be disabled by setting a property of the DicomDataset before adding content.
+
+
 # 4.0.1
 
 On March 13th, 2019 *fo-dicom* 4.0.1 was officially released.
