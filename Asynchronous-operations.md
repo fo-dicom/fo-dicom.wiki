@@ -23,9 +23,6 @@ The public API has been extended with the following methods:
     DicomClient
     {
       Task SendAsync(string host, int port, bool useTls, string callingAe, string calledAe);
-      Task SendAsync(Stream stream, string callingAe, string calledAe);
-      Task<bool> WaitForAssociationAsync(int millisecondsTimeout);
-      Task ReleaseAsync();
     }
 
 ### Usage
@@ -39,9 +36,6 @@ To save an existing file:
 
 To asynchronously send a service request to some DICOM server:
 
-    var client = new DicomClient();
-    client.AddRequest(new DicomCEchoRequest());
-    await client.SendAsync("DICOMSERVER", 11112, false, "SCU", "ANY-SCP");
-
-### Legacy methods
-The legacy approach using `Begin` and `End` constructs ([Asynchronous Programming Model, APM](https://msdn.microsoft.com/en-us/library/ms228963.aspx)) is still maintained in the public API, but where applicable these methods have been transformed into *extension methods*. The *APM* methods have been declared `[Obsolete]` and may eventually be removed entirely from the *fo-dicom* project.
+    var client = new DicomClient("DICOMSERVER", 11112, false, "SCU", "ANY-SCP");
+    await client.AddRequestAsync(new DicomCEchoRequest());
+    await client.SendAsync();
