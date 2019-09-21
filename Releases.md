@@ -1,3 +1,22 @@
+# 4.0.3
+
+On September 21st, 2019 *fo-dicom* 4.0.3 was officially released.
+
+The list of changes and bugfixex contain the following:
+
+* Fix bug when opening a file with FileReadOption.SkipLargeTags.
+* Fix bug that images are broken when transcoding to JpegProces14.
+* Add the ability to enforce a maximum number of DICOM requests per association to the new DICOM client.
+* Add AutoValidate property also to DicomDirectory class. And new global static property DicomValidation.PerformValidation to turn off validation for every DicomDataset.
+* Add support for timeout detection on DICOM requests. Events on Requests and DicomClient are thrown in case of timeout.
+* New Option MaxPDULength in DicomServiceOption.
+* Rewrite SOP class extended negotiation support.
+
+The complete list of changes can be found [here](https://github.com/fo-dicom/fo-dicom/blob/development/ChangeLog.md#v403-9212019)
+
+There are no **breaking changes** from version 4.0.2 to version 4.0.3.
+
+
 # 4.0.2
 
 On July 30th, 2019 *fo-dicom* 4.0.2 was officially released.
