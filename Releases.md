@@ -1,3 +1,23 @@
+# 4.0.4
+
+On January 17th 2020 *fo-dicom* 4.0.4 was officially released
+
+The list of changes and bugfixes contain the following:
+
+* Asynchronous counterparts to IDicomCEchoProvider, IDicomCFindProvider, IDicomCStoreProvider, IDicomCMoveProvider, IDicomCGetProvider and IDicomNServiceProvider
+* Disable validation when cloning/copying existing DicomDatasets. Exceptions has been thrown when anonymizing files that contain invalid content.
+* Fixed bug that FileReadOption.SkipLargeTags caused that only parts of a FragmentSequece have been read, which then lead to further errors. Now the whole FragmentSequence is skipped if only one part of this sequence is skipped.
+* Implementation of IImage with ImageSharp, which is pure managed and can be used on any operation system.
+* Fixed bug where DicomDataset.TryGetString throws if the element is an empty number-based element.
+* Fixed bug where VOI LUT was not applied correctly
+* Fixed bug that exception was thrown when cloning to Jpeg Process2_4 when parameters are set to null.
+* Some continuations in the new DicomClient were not properly marked with ConfigureAwait, which could cause trouble. And prevent SSL handshake freeze from blocking the TCP listener.
+
+The complete list of changes can be found [here](https://github.com/fo-dicom/fo-dicom/blob/development/ChangeLog.md#v404-1172020)
+
+There are no **breaking changes** from version 4.0.3 to version 4.0.4.
+
+
 # 4.0.3
 
 On September 21st, 2019 *fo-dicom* 4.0.3 was officially released.
