@@ -1,3 +1,20 @@
+# 4.0.5
+
+On May 18th 2020 *fo-dicom* 4.0.5 was officially released.
+
+This release contains the following bugfixes:
+
+* Fixed bug where DicomTags of ValueRepresentation LT have not been validated.
+* Fixed bug where unawaited task threw unhandled exception, that where caught in finalizer thread when stopping Dicom Server.
+* Fixed bug where dependency of fo-dicom.ImageSharp nuget package was wrong.
+* Fixed bug where reading of SQ of length 0 froze.
+* Fixed bug where DicomDictionary accessor thew exception on unknown keyword instead of returning null.
+* Fixed bug where comparing instance of class DicomStatus with null returned wrong value.
+* Fixed bug where overlay origin was not set correctly.
+* Fixed bug where encoding was missing JsonDicomConverter on LO, SH and PN.
+
+There are no **breaking changes** from version 4.0.4 to version 4.0.5.
+
 # 4.0.4
 
 On January 17th 2020 *fo-dicom* 4.0.4 was officially released
