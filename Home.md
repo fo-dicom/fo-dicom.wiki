@@ -61,6 +61,8 @@ Located at [https://fo-dicom.github.io/](https://fo-dicom.github.io/)
 # External links
 [Create dicom dataset from secondary capture image](https://gist.github.com/mdubey82/4030263), contributed by [@mdubey82](https://github.com/mdubey82)
 
+[https://saravanansubramanian.com/dicomtutorials/](https://saravanansubramanian.com/dicomtutorials/), DICOM tutorial including fo-dicom in some sample code. 
+
 # Showcases
 [DICOMcloud](https://github.com/DICOMcloud/DICOMcloud), Azure friendly DICOMweb Part 13 .NET server with QIDO-RS, WADO-RS, STOW-RS and WADO-URI RESTful implementations, developed by [Zaid Safadi](https://github.com/Zaid-Safadi).
 
