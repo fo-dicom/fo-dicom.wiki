@@ -22,7 +22,7 @@ The public API has been extended with the following methods:
 
     DicomClient
     {
-      Task SendAsync(string host, int port, bool useTls, string callingAe, string calledAe);
+      Task SendAsync(DicomClientCancellationMode cancellationMode, CancellationToken cancellationToken);
     }
 
 ### Usage
