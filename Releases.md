@@ -1,3 +1,27 @@
+# 4.0.6
+
+On August 06th 2020 *fo-dicom* 4.0.6 was officially released.
+
+This release contains the following bugfixes:
+
+- Fixed bug where DICOM tag conversion for private tags for element numbers xxff was not possible.
+- Fixed bug where deserialization in JsonDicomConverter for NaN value in VR=FL did not work.
+- Fixed bug where an IOException was thrown when reading/sending files bigger than 2GB.
+- Fixed bug where DicomValidator complained about ESC character in LO.
+- Fixed bug where DicomValidation for UI complained when adding an existing file to DicomDirectory.
+- Fixed bug where an exception occurred in indexer of VOISequenceLUT Class.
+- Fixed bug where the DicomClient got stuck when any Exception (except IOException) occurs while sending a PDU over the network.
+- Fixed bug where the size of uncompressed YBR_FULL_422 images is calculated wrong.
+
+This release contains the following changes:
+
+- The original TransferSyntax is now always sent as separate PresentationContext, so that it can be choosen more often over the default ImplicitVRLittleEndian.
+- New interface IDicomNEventReportRequestProvider for DicomServer. This is necessary to handle synchronous storage commitment on server.
+- Update to DICOM Standard 2020b.
+- A handler for N-Event requests in DicomClient, which is required to implement synchronous storage commitment.
+
+There are **no breaking changes** from version 4.0.5 to version 4.0.6.
+
 # 4.0.5
 
 On May 18th 2020 *fo-dicom* 4.0.5 was officially released.
