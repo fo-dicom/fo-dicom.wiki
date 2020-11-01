@@ -1,3 +1,26 @@
+# 4.0.7
+
+On November 1st 2020 *fo-dicom* 4.0.7 was officially released.
+
+This release contains the following bugfixes:
+* Fixed bug where PixelSpacing was read wrong in FrameGeometry class.
+* Fixed bug where valid string decimals threw DicomValidationException.
+* Fixed bug where Storege Commitment Push Model SOP Class was mapped to a wrong DicomStorageCategory.
+* Fixed bug where opening deflated dicom file was extremly slow.
+* Fixed bug where handling of MaximumPDULength of DicomClient was not handled correctly.
+* Fixed bug where caching of pixel data in a multiframe DicomImage returned the wrong data when rendering the same image multithreaded.
+* Fixed bug where special characters in association request crashed DicomServer.
+* Fixed bug of IPv6 issue in DesktopNetworkStream.
+* Fixed bug where DS VR type value ending with \0 failed to serialize in JsonDicomConverter.
+* Fixed bug where deflated dicom files that contained sequences could not be opened correctly.
+
+This release contains the following changes:
+* Date (DA) and DateTime (DT) tags now support range validation.
+* Optimize DicomTag.GetHashCode and improve performance.
+* Allow disabling validation in JsonDicomConverter.
+
+There are **no breaking changes** from version 4.0.6 to version 4.0.7.
+
 # 4.0.6
 
 On August 06th 2020 *fo-dicom* 4.0.6 was officially released.
