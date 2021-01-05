@@ -5,6 +5,8 @@ Located at [https://fo-dicom.github.io/](https://fo-dicom.github.io/)
 
 [[Releases]]
 
+[Upgrade from version 4 to 5](https://github.com/fo-dicom/fo-dicom/wiki/Upgrade-from-version-4-to-version-5)
+
 # For end users
 
 #### Installation
