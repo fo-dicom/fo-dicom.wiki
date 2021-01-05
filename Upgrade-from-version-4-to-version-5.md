@@ -38,3 +38,36 @@ The new interface `IServiceProviderHost` manages, if there is an internal Servic
 
 ### Breaking Changes
 
+* The namespace changed from `Dicom` to `FellowOakDicom`, because "Dicom" was too wide as root namespace. Guideline say that the root namespace should contain companyname (or product name). 
+
+* `IOManager` is removed. Instead of calling `IOManager.CreateFileReference(path)` now directly create a new instance `new Filereference(path)` or `FileReferenceFactory.Create(path)`. The same is true for `DirecotryReference`.
+
+* In general: all *Manager classes with their static `.SetImplementation` initializers have been replaced by Dependency Injection.
+
+* By default there is only `RawImageManager` implementation for `IImageManager`. To have `WinFormsImageManager` or `WPFImageManager` you have to reference the package *fo-dicom.Imaging.Desktop*. To use `ImageSharpImageManager` you have to reference *fo-dicom.Imaging.ImageSharp*.
+
+* There are now only asynchronous server provider interfaces. All synchronous methods have been replaced by asynchronous.
+
+* Instances of `DicomClient` and `DicomServer` are not created directly, but via a `DicomClientFactory` or a `DicomServerFactory`.
+  If you are in a "DI-Environment" like Asp.Net, then inject a `IDicomClientFactory` instance and use this to create a DicomClient. Otherwise call `DicomClientFactory.CreateDicomClient(...)`. This is a wrapper around accessing the internal DI container, getting the registered IDicomClientFactory and then calling this. So this is more overhead.
+
+* DicomServiceOptions cannot be passed as parameter to DicomServer constructor/factory any more, but the values of options have to be set to the created instance of DicomServer.
+
+* Classes `DicomFileReader`, `DicomReader`, `DicomReaderCallbackObserver` etc are now internal instead of public, because the resulting Datasets are wrong/inconsistent and need further changes. Therefore its usage is dangerous for users.
+
+* obsolte methods/classes/properties are removed:
+  * `DicomValidation.AutoValidation`: Call `DicomSetupBuilder.SkipValidation()` instead.
+  * `Dicom.Network.DicomClient`: use `FellowOakDicom.Network.Client.DicomClient` instead.
+  * `Dicom.Network.IDicomServiceUser`: use `IDicomClientConnection` instead.
+  * `ChangeTransferSyntax(..)` extension methods for `DicomFile` and `DicomDataset`: use the method `Clone(..)` instead.
+  * `DicomDataset.Get<T>`: use `GetValue`, `GetValues`, `GetSingleValue` or `GetSequence` instead.
+  * `DicomDataset.AddOrUpdatePixelData`:  use `DicomPixelData.AddFrame(IByteBuffer)` to add pixel data to underlying dataset.
+  * `DicomUID.Generate(name)`: use `DicomUID.Generate()` instead.
+  * `DicomUID.IsValid(uid)`: use `DicomUID.IsValidUid(uid)` instead.
+  * `DicomUIDGenerator.Generate()` and `DicomUIDGenerator.GenerateNew()`: use `DicomUIDGenerator.GenerateDerivedFromUUID()`
+  * `DicomImage.Dataset`, `DicomImage.PixelData` and `DicomImage.PhotometricInterpretation`: do not load the DicomImage directly from filename if you also need access to the dataset, but load the DicomDataset from file first and then construct the DicomImage from this loaded DicomDataset. Then you can access both.
+
+* `DicomStringElement` and derived classes do not have the "encoding" parameter in constructor, that takes a string-value. And `DicomDataset.Add(OrUpdate)` does not take an "encoding" parameter any more, instead the DicomDataset has a property `TextEncoding`, that is applied to all string-based tags within that DicomDataset and sub-datasets in sequences.
+
+* in update to DICOM2020e the keywords, that are provided by Nema, are used. therefore some DicomUID-Names changed.
+
