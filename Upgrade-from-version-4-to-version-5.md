@@ -22,7 +22,7 @@ The new interface `IServiceProviderHost` manages, if there is an internal Servic
 
 * <u>DicomServer uses DI to create the instances of your `DicomService`</>. That means that you can use constructor injection there. So if you registered some instances in DI container, then you can utilize those within your DicomService.
 
-* <u>More asnychronous methods</u>. More methods and interfaces are now asynchronous.
+* <u>More asnychronous methods</u>. More methods and interfaces are now asynchronous. So now also IAsyncEnumerator using Microsoft.Bcl.AsyncInterfaces are used in some interfaces. This requires to update C# language version to at least 8.0
 
 * <u>A new class `DicomClientOptions`</u> holds all the options of a DicomClient to be passed instead of the huge list of parameters.
 
@@ -34,12 +34,7 @@ The new interface `IServiceProviderHost` manages, if there is an internal Servic
 
 * <u>Text encoding in DICOM tags</u> is now handled completely different. While you had to add the encoding as parameter when adding a string to a DicomDataset, this is now not necessary any more. When the DicomDataset is serialized into a network- or file-stream, then the encoding is detected from the DicomDataset and this encoding is then used to serialize the strings.
 
-* Switch to IAsyncEnumerator using Microsoft.Bcl.AsyncInterfaces. LanguageVersion is set to 8.0. 
-* internal: SCU now sends two presentation context per CStoreRequest: one with the original TS and one with the additional and the mandatory ImplicitLittleEndian. So the chance is higher to send the file without conversion. (#1048)
-* Optimize DicomTag.GetHashCode()
-* Bug fix: Prevent special characters in association requests from crashing Fellow Oak DICOM (#1104)
-* Make DicomService more memory efficient. Use existing streams in PDU and do not create new Memorystreams for every PDU. (#1091)
-* Bug fix: No DICOM charset found for GB18030 in .NET Core (#1125)
+* <u>Various bug fixes ... </u>
 
 ### Breaking Changes
 
