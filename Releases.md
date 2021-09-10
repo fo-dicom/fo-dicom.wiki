@@ -1,4 +1,4 @@
-# 4.0.7
+# 4.0.8
 
 On September 10th 2021 *fo-dicom* 4.0.8 was officially released.
 
