@@ -1,5 +1,26 @@
 # 4.0.7
 
+On September 10th 2021 *fo-dicom* 4.0.8 was officially released.
+
+This release contains the following bugfixes:
+* Fixed bug where no DICOM charset was found for GB18030 in .NET Core (#1125)
+* Fixed bug where validatein failed incorrectly for VR Type DS (#1141)
+* Fixed bug where timeout detection stopped DicomClient prematurely.
+* Fixed bug where parsing of datasets with a final SequenceDelimiterItem at the end failed (#1157)
+* Fixed bug where DicomDirectory threw exception on calling the constructor with no parameters (#1176)
+* Fixed bug where anonymizer did not parse the items contained in sequences (#1202)
+
+This release contains the following changes:
+* Adds some missing properties to IDicomClient interface (#1171)
+* FrameGeometry is enhanced so that it also works for DX, CR or MG images. (#1138)
+
+There is the following **breaking change** from version 4.0.7 to version 4.0.8:
+
+* The generated definitions are updated to DICOM Standard 2021b. Now Nema also provides Keywords for the UIDs, these are used in order to be in sync with the DICOM standard. Because of that, some UID keywords have changed.
+
+
+# 4.0.7
+
 On November 1st 2020 *fo-dicom* 4.0.7 was officially released.
 
 This release contains the following bugfixes:
