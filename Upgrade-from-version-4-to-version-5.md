@@ -34,6 +34,12 @@ The new interface `IServiceProviderHost` manages, if there is an internal Servic
 
 * <u>Text encoding in DICOM tags</u> is now handled completely different. While you had to add the encoding as parameter when adding a string to a DicomDataset, this is now not necessary any more. When the DicomDataset is serialized into a network- or file-stream, then the encoding is detected from the DicomDataset and this encoding is then used to serialize the strings.
 
+* <u>Code Extensions</u> are now implemented when decoding datasets with multiple encodings.
+
+* <u>Pixel manipulation pileline</u> internally now uses `System.Double` instead of `System.Int32`. So no data loss because of rounding errors is avoided.
+
+* <u>Volume calcualation and MPR</u> is basically supported. Some helper classes support building volume data and calculate slices from that volume.
+
 * <u>Various bug fixes ... </u>
 
 ### Breaking Changes
@@ -69,5 +75,6 @@ The new interface `IServiceProviderHost` manages, if there is an internal Servic
 
 * `DicomStringElement` and derived classes do not have the "encoding" parameter in constructor, that takes a string-value. And `DicomDataset.Add(OrUpdate)` does not take an "encoding" parameter any more, instead the DicomDataset has a property `TextEncoding`, that is applied to all string-based tags within that DicomDataset and sub-datasets in sequences.
 
-* in update to DICOM2020e the keywords, that are provided by Nema, are used. therefore some DicomUID-Names changed.
+* in update to DICOM2021a the keywords, that are provided by Nema, are used. therefore some DicomUID-Names changed.
 
+* Instead of System.Drawing.Color now Color32 is used, to make the code more platform independent (#1140)
