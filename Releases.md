@@ -1,3 +1,10 @@
+# 5.0.0
+
+On September 13th 2021 *fo-dicom* 5.0.0 was officially released.
+
+This release contains many structural and internal changes compared to version 4. Therefore there is a separate wiki-page to list the changes and breaking changes: [Upgrade from version 4 to 5](https://github.com/fo-dicom/fo-dicom/wiki/Upgrade-from-version-4-to-version-5).
+
+
 # 4.0.8
 
 On September 10th 2021 *fo-dicom* 4.0.8 was officially released.
