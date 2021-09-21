@@ -72,4 +72,4 @@ Located at [https://fo-dicom.github.io/](https://fo-dicom.github.io/)
 
 [DocDo](https://www.docdo.com.br/v3/index.php?lang=en), Unity based online tool for 3D virtual reconstruction
 
-[Blazor-Dicom](https://maherjendoubi.io/blazor-dicom), *fo-dicom* and Blazor on clientside inside web browser
+[Blazor-Dicom](https://github.com/MaherJendoubi/FoDicomBlazorDemo), *fo-dicom* and Blazor on clientside inside web browser
