@@ -1,3 +1,24 @@
+# 5.0.1
+
+On November 11th 2021 *fo-dicom* 5.0.1 was officially released.
+
+This release contains the following bugfixes:
+* Fix the exception that was thrown when rendering a single color image.
+* Fix a serialization issue by preventing DicomJsonConverter from consuming root end object token (#1251)
+* Fixed the bug where a incorrect Source PDU Field was sent in Association Abort Request (#984)
+
+This release contains the following changes:
+* Drastically reduce memory consumption when saving a DICOM file
+* Add missing handling of UV, SV and OV in DicomDatasetReaderObserver.OnElement
+* It is now not possible to add a DICOM element with invalid group ID to DICOM meta information (#750)
+* XML documentation is now included in nuget package
+* Files bigger than 2GB can now be processed (#1148)
+
+There are **breaking changes** from version 5.0.0 to version 5.0.1.
+* `DicomFile.Open` now throws a `DicomFileException` if the file size is less than 132 bytes, previously it returned `null`. (#641)
+
+
+
 # 5.0.0
 
 On September 13th 2021 *fo-dicom* 5.0.0 was officially released.
