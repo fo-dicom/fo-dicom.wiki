@@ -32,6 +32,8 @@ The new interface `IServiceProviderHost` manages, if there is an internal Servic
 
 * <u>Faster and more efficient json serialization/deserialization</u> based on `System.Text.Json` is now included in *fo-dicom.core* without the need to add a extra nuget-package. But you can still include the nuget-package to serialize/deserialize based on `Newtonsoft.Json`.
 
+* <u>No need to use fo-dicom.json anymore, serialization/deserialization can be done using FellowOakDicom.Serialization.DicomJson with the methods ConvertJsonToDicomArray(string jsonstring), ConvertJsonToDicom(string jsonstring) and ConvertDicomToJson(DicomDataset dataset) </u>
+
 * <u>Text encoding in DICOM tags</u> is now handled completely different. While you had to add the encoding as parameter when adding a string to a DicomDataset, this is now not necessary any more. When the DicomDataset is serialized into a network- or file-stream, then the encoding is detected from the DicomDataset and this encoding is then used to serialize the strings.
 
 * <u>Code Extensions</u> are now implemented when decoding datasets with multiple encodings.
