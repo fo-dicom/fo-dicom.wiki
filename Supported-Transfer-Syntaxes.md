@@ -1,3 +1,24 @@
+# Codec in version 5
+
+Up until version 4.* fo-dicom shipps somce codecs. But those codecs do have quite some limitations and have not been maintained for long time. See below for further information
+
+Efferent Health thankfully updated the codec to run on desktop, linux and mac and now is maintaining the codec in this repository [Efferent-Health/fo-dicom.Codecx](https://github.com/Efferent-Health/fo-dicom.Codecs).
+From fo-dicom version 5 on, fetch the latest nuget package [fo-dicom.Codecs](https://www.nuget.org/packages/fo-dicom.Codecs/) and register it in your DI container.
+
+# Custom Transfer Syntaxes
+
+Since **version 4.0.1** and highter fo-dicom supports custom Transfer Syntaxes. If a DICOM image with a custom / unknown Transfer Syntax is received or opened then fo-dicom assumes that it is 
+* Little Endian
+* Explicit VR
+* Encapsulated
+
+When trying to render the pixel data or when trying to transcode the pixel data, fo-dicom throws an exception since it cannot know how to decode the pixel data. The application has to read and write the byte array directly.
+If there is a custom Transfer Syntax that does not fit the default parameters, then this Transfer Syntax can be registered anytime before accessing the DicomDataset via the static method `DicomTransferSyntax.Register(DicomUID uid, Endian endian, bool isExplicitVR = true, bool isEncapsulated = true)`, and also Unregistered or Queried.
+
+# Limitations of codec up to version 4
+
+The codec that is included in fo-dicom up to version 4 only supports the following Transfer Syntaxes depending on the platform where the application is running.
+
 Name | UID | Desktop<sup>1</sup> | Universal<sup>2</sup> | .NET&nbsp;Core | Android | &nbsp;iOS&nbsp; | Mono | Unity | Name
 --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | ---
 Implicit VR Little Endian<sup>3</sup> | 1.2.840.10008.1.2 | ✔️  | ✔️  | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | Implicit VR Little Endian
@@ -21,12 +42,3 @@ RLE Lossless | 1.2.840.10008.1.2.5 | ✔️  | ✔️  | ✔️ | ✔️ | ✔�
 <sup>5</sup>Default Transfer Syntax for Lossy JPEG 12-bit Image Compression (Process 4 only)  
 <sup>6</sup>SV1 = Selection Value 1; Default Transfer Syntax for Lossless JPEG Image Compression  
 
-# Custom Transfer Syntaxes
-
-Since **version 4.0.1** and highter fo-dicom supports custom Transfer Syntaxes. If a DICOM image with a custom / unknown Transfer Syntax is received or opened then fo-dicom assumes that it is 
-* Little Endian
-* Explicit VR
-* Encapsulated
-
-When trying to render the pixel data or when trying to transcode the pixel data, fo-dicom throws an exception since it cannot know how to decode the pixel data. The application has to read and write the byte array directly.
-If there is a custom Transfer Syntax that does not fit the default parameters, then this Transfer Syntax can be registered anytime before accessing the DicomDataset via the static method `DicomTransferSyntax.Register(DicomUID uid, Endian endian, bool isExplicitVR = true, bool isEncapsulated = true)`, and also Unregistered or Queried.
