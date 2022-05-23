@@ -1,3 +1,32 @@
+# 5.0.3
+
+On May 23rd 2022 *fo-dicom* 5.0.3 was officially released.
+
+This release contains the following bugfixes:
+* Fixed bug where anonymization threw an exception if a DicomTag of VR UI contained no value (#1308)
+* Catch exception in logmessage, to avoid making the application crash because of logging (#1288)
+* Fixed StreamByteBuffer to read an internally buffered stream completely (#1313)
+* Fixed bug where disposal of DicomService could throw an exception if the buffered write stream still had content (#1319)
+* Fix VR's SV and UV VR Length field (#1386)
+
+This release contains the following changes:
+* Update to DICOM Standard 2022b
+* Added option `numberSerializationMode` to `JsonDicomConverter` that allows different modes for serializing DS/IS/UV/SV DICOM items, including handling of invalid values (#1354 & #1362)
+* Added an extension to get a DateTimeOffset respecting the timezone info in the dataset (#1310)
+* Optimize performance and reduce memory allocations in network layer (#1291)
+* Add new API for expert DICOM client connections/associations. This new API gives full control over the connection, association and requests when sending DICOM requests (#1144)
+* Rewrite "DicomClient" based on the new advanced API. The state based implementation is gone. The public API has remained the same. (#1144)
+* Ignore empty VOI LUT and Modality LUT Sequence (#1369)
+* Validate calling AE and called AE length when creating a DicomClient (#1323)
+* Improve handling of WSI creation: faster offset table calucation and a naming of temp files to allow more than 64.000.
+* DicomAnonymizer private fields and methods changed to protected so they can be used in subclasses, made instance methods virtual so they can be overridden in subclasses
+
+There are **the following breaking changes** from version 5.0.2 to version 5.0.3
+* Subclasses of DicomService will have to pass an instance of DicomServiceDependencies along to the DicomService base constructor. This replaces the old LogManager / NetworkManager / TranscoderManager dependencies. (#1291)
+* Subclasses of DicomServer will have to pass an instance of DicomServerDependencies along to the DicomServer base constructor. This replaces the old NetworkManager / LogManager dependencies. (#1291)
+* DicomClient no longer has a NetworkManager, LogManager or TranscoderManager, these are to be configured via dependency injection. (#1144)
+
+
 # 5.0.2
 
 On January 10th 2022 *fo-dicom* 5.0.2 was officially released.
