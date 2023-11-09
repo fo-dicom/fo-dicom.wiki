@@ -1,0 +1,1 @@
+Dicom.Imaging.Codec.DicomCodecException: 'Decoding dataset with transfer syntax: RLE Lossless is not supported. See here to get help resolving the reason: https://github.com/fo-dicom/fo-dicom/wiki/Native-codecs-on-.NET'
