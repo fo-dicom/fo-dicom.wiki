@@ -1,13 +1,13 @@
 # Codec in version 5
 
-Up until version 4.* fo-dicom shipps somce codecs. But those codecs do have quite some limitations and have not been maintained for long time. See below for further information
+Up until version 4.* fo-dicom ships some codecs. But those codecs do have quite some limitations and have not been maintained for long time. See below for further information
 
 Efferent Health thankfully updated the codec to run on desktop, linux and mac and now is maintaining the codec in this repository [Efferent-Health/fo-dicom.Codecx](https://github.com/Efferent-Health/fo-dicom.Codecs).
 From fo-dicom version 5 on, fetch the latest nuget package [fo-dicom.Codecs](https://www.nuget.org/packages/fo-dicom.Codecs/) and register it in your DI container.
 
 # Custom Transfer Syntaxes
 
-Since **version 4.0.1** and highter fo-dicom supports custom Transfer Syntaxes. If a DICOM image with a custom / unknown Transfer Syntax is received or opened then fo-dicom assumes that it is 
+Since **version 4.0.1** and higher fo-dicom supports custom Transfer Syntaxes. If a DICOM image with a custom / unknown Transfer Syntax is received or opened then fo-dicom assumes that it is
 * Little Endian
 * Explicit VR
 * Encapsulated
@@ -35,10 +35,9 @@ JPEG 2000 Image Compression (Lossless Only) | 1.2.840.10008.1.2.4.90 | ✔️  |
 JPEG 2000 Image Compression | 1.2.840.10008.1.2.4.91 | ✔️  | ✔️ | 8&#8209;bit | 8&#8209;bit | 8&#8209;bit | 8&#8209;bit |   | JPEG 2000 Image Compression
 RLE Lossless | 1.2.840.10008.1.2.5 | ✔️  | ✔️  | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | RLE Lossless
 
-<sup>1</sup>*.NET Framework* package  
-<sup>2</sup>*Universal Windows Platform* (UWP), Windows 10 package  
-<sup>3</sup>Default Transfer Syntax for DICOM  
-<sup>4</sup>Default Transfer Syntax for Lossy JPEG 8-bit Image Compression  
-<sup>5</sup>Default Transfer Syntax for Lossy JPEG 12-bit Image Compression (Process 4 only)  
-<sup>6</sup>SV1 = Selection Value 1; Default Transfer Syntax for Lossless JPEG Image Compression  
-
+<sup>1</sup>*.NET Framework* package
+<sup>2</sup>*Universal Windows Platform* (UWP), Windows 10 package
+<sup>3</sup>Default Transfer Syntax for DICOM
+<sup>4</sup>Default Transfer Syntax for Lossy JPEG 8-bit Image Compression
+<sup>5</sup>Default Transfer Syntax for Lossy JPEG 12-bit Image Compression (Process 4 only)
+<sup>6</sup>SV1 = Selection Value 1; Default Transfer Syntax for Lossless JPEG Image Compression
