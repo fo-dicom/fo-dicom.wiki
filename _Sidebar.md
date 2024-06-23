@@ -4,5 +4,4 @@
 [![Google Groups](https://img.shields.io/badge/Google-Groups-blue.svg)](https://groups.google.com/forum/#!forum/fo-dicom)
 [![NuGet](https://img.shields.io/nuget/v/fo-dicom.svg)](https://www.nuget.org/packages/fo-dicom/)
 [![NuGet Pre Release](https://img.shields.io/nuget/vpre/fo-dicom.svg)](https://www.nuget.org/packages/fo-dicom/)
-![build development](https://github.com/fo-dicom/fo-dicom/workflows/build/badge.svg?branch=development)
 
