@@ -1,3 +1,36 @@
+# 5.1.3
+
+On June 27th 2024 *fo-dicom* 5.1.3 was officially released.
+
+This release contains the following bugfixes:
+* Fix rendering of files with photometric interpretation YBR_RCT or YBR_ICT (#1734)
+* Fix rendering multiframe image when several frames are rendered in parallel
+* Fix rendering of compressed data where the photometric interpretation changed while decompressing data.
+* Fix performance regression in DicomServer (#1776)
+* Fix bug where reading parallel from the a stream file returned wrong data (#1653)
+* Fix rendering of images with 1 bit stored, where the image does not povide windowing values (#1432)
+* Fix issue that applying FallbackEncoding was not working when SpecificCharacterSet tag is missing (#1159)
+* Fix race condition in GenericGrayscalePipeline that could trigger a NullReferenceException (#1759)
+
+This release contains the following changes:
+* Update to DICOM Standard 2024c
+* Added core support for HTJ2K-based transfer syntaxes (not actual codec) (#1687)
+* Reduce the memory impact of the DicomDatasetComparer. By a static property DicomDataset.CompareInstancesByContent the usage of DicomDatasetComparer in DicomDataset.Equals can be disabled globally. (#1807)
+* Add support for parsing DICOM files where the pixel data is not properly closed with a SequenceDelimitationItem (#1339)
+* Update Dicom json converter to handle Infinity values for FL and FD VRs (#1725)
+* Add support for rendering multiframe DICOM files where last fragment is 0 bytes (#1586)
+* Use information from Functional Group Sequences when rendering EnhancedCT, EnhancedMR or BTO objects
+* DicomImage can cache decompressed pixel data, render-LUT or rendered image.
+* New properties CacheMode and AutoAplyLUTToAllFrames in DicomImage.
+* Apply FallbackEncoding of DicomServices to the DicomDatasets that are sent through this DicomService (#1642)
+* Add resiliency against WindowCenter or WindowWidth containing gibberish (#1756)
+* Ignore overlay data that is too small (#1728)
+* Allow leading zeros in DS values (#1793)
+* Correctly handle gb2312 (ISO 2022 IR 58) character encoding (#1805)
+
+There are **the following breaking changes** from version 5.1.2 to version 5.1.3
+* Calculation of VOI LUT function LINEAR_EXACT changed as defined since DICOM Standard 2019d
+
 # 5.1.2
 
 On December 21st 2023 *fo-dicom* 5.1.2 was officially released.
