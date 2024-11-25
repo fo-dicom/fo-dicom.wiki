@@ -1,3 +1,13 @@
+# 5.1.5
+
+On October 27th 2024 *fo-dicom* 5.1.5 was officially released.
+
+This release contains the following bugfixes:
+* Fix regression which caused an exception if writing with an empty SpecificCharacterSet tag (#1879)
+* Fix issue where DicomDataset.FunctionalGroupValues throws IndexOutOfBounds in case of an empty SharedFunctionalGroupSequence (#1884)
+
+There are **no breaking changes** from version 5.1.4 to version 5.1.5
+
 # 5.1.4
 
 On October 27th 2024 *fo-dicom* 5.1.4 was officially released.
