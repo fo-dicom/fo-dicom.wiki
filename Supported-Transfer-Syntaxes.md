@@ -2,7 +2,7 @@
 
 Up until version 4.* fo-dicom ships some codecs. But those codecs do have quite some limitations and have not been maintained for long time. See below for further information
 
-Efferent Health thankfully updated the codec to run on desktop, linux and mac and now is maintaining the codec in this repository [Efferent-Health/fo-dicom.Codecx](https://github.com/Efferent-Health/fo-dicom.Codecs).
+Efferent Health thankfully updated the codec to run on desktop, linux and mac and now is maintaining the codec in this repository [Efferent-Health/fo-dicom.Codecs](https://github.com/Efferent-Health/fo-dicom.Codecs).
 From fo-dicom version 5 on, fetch the latest nuget package [fo-dicom.Codecs](https://www.nuget.org/packages/fo-dicom.Codecs/) and register it in your DI container.
 
 # Custom Transfer Syntaxes
