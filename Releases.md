@@ -1,3 +1,25 @@
+# 5.2.0
+
+On February 3rd 2025 *fo-dicom* 5.2.0 was officially released.
+
+This release contains the following bugfixes:
+* Fix bug where VOI LUT Function with empty value caused a crash (#1891)
+* Fixed bug, where milliseconds have been cut away when adding a Datetime to a DicomDataset (#1719)
+* Fix parsing of invalid DICOM files, that contain "," as decimal separator in DS values (#1296)
+* Fix parsing files from stream created by HttpClient (#1698)
+
+This release contains the following changes:
+* Update to DICOM Standard 2024d
+* Add ConnectionTimeout to ClientConnectionOptions (#1784)
+* Refactor the parser to make it better maintainable
+* The optional AffectedSopInstanceUID is added to the CStoreResponse by default. (#1390)
+* DicomDataset.AddOrUpdate also allows passing DicomSequence as argument type (#1664)
+* Enable reading DICOMDIR files where the offsets are not correctly but at cleast close (#1927)
+
+There are the following **breaking changes** from version 5.1.5 to version 5.2.0
+- the IByteSource interface has changed
+- DicomElement.ValueRepresentation.ValidateString() now throws a DicomValidationException if a null value is passed (#1590)
+
 # 5.1.5
 
 On October 27th 2024 *fo-dicom* 5.1.5 was officially released.
