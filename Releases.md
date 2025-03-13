@@ -1,3 +1,17 @@
+# 5.2.1
+
+On March 13th 2025 *fo-dicom* 5.2.1 was officially released.
+
+This release contains the following bugfixes:
+* Fixed regression in parser where group length of VR UN was parsed wrong (#1941)
+
+This release contains the following changes:
+* Update to DICOM Standard 2025a
+* UseFellowOakDicom registers the default services only if there are not yet some services registered (#1929)
+
+There are **no breaking changes** from version 5.2.0 to version 5.2.1
+
+
 # 5.2.0
 
 On February 3rd 2025 *fo-dicom* 5.2.0 was officially released.
