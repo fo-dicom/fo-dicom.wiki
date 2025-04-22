@@ -1,3 +1,17 @@
+# 5.2.2
+
+On April 22nd 2025 *fo-dicom* 5.2.2 was officially released.
+
+This release contains the following changes:
+* Update to DICOM Standard 2025b
+* Render images with window width < 1, but apply LINEAR_EXACT on rendering. (#1905)
+* Use current version of fo-dicom.Codecs in tests and DicomDump supporting Windows arm64 builds
+* New package fo-dicom.Imaging.SkiaSharp (#1956)
+* Send Command and Data in separate PDUs via network (#1960)
+* Successfully opening an invalid file that contains some delimiter items at the end of the file (#1958)
+
+There are **no breaking changes** from version 5.2.1 to version 5.2.2
+
 # 5.2.1
 
 On March 13th 2025 *fo-dicom* 5.2.1 was officially released.
