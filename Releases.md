@@ -21,7 +21,7 @@ This release contains the following changes:
 * Possibility to specify port number 0 when creating a DicomServer to let the OS assign an available port, following standard socket API behavior. (#1990)
 
 There are the following **breaking changes** from version 5.2.2 to version 5.2.3
-- **Breaking change**: IDicomClientFactory does not have the parameters IOptions<DicomClientOption> and IOptions<DicomServiceOption> any more. (#1977)
+- IDicomClientFactory does not have the parameters IOptions<DicomClientOption> and IOptions<DicomServiceOption> any more. (#1977)
 
 # 5.2.2
 
