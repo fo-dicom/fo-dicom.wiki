@@ -1,3 +1,16 @@
+# 5.2.4
+
+On October 3rd 2025 *fo-dicom* 5.2.4 was officially released.
+
+This release contains the following bugfixes:
+* Fix issue where DicomFile.Clone did not do a deep-clone (#2025)
+* Fix the reference to a wrong package of System.Text.Encoding.CodePages (#2021)
+
+This release contains the following changes:
+* update to DICOM standard 2025d
+
+There are **no breaking changes** from version 5.2.3 to version 5.2.4
+
 # 5.2.3
 
 On September 18th 2025 *fo-dicom* 5.2.3 was officially released.
