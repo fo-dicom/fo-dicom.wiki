@@ -1,3 +1,19 @@
+# 5.2.5
+
+On November 16th 2025 *fo-dicom* 5.2.5 was officially released.
+
+This release contains the following bugfixes:
+* Fix issue where creating an instance of ImageData when Pixel Spacing DICOM tags are present but empty causes an exception (#2043)
+
+This release contains the following changes:
+* Add INetoworkMetricsCollector, that is invoked by DicomService, to optionally collect metrics (#2039)
+* Add support for constructing ImageData/VolumeData from multi-frame datasets (#2015)
+* Added some private tags to dictionary (#2027)
+* Rework disposing and cleanup of finished DICOM Clients in DicomServer (#2046)
+* new interface IAsyncDicomService where OnConnectionClosedAsync and OnAbortAsync are invoked (#2056)
+
+There are **no breaking changes** from version 5.2.4 to version 5.2.5
+
 # 5.2.4
 
 On October 3rd 2025 *fo-dicom* 5.2.4 was officially released.
