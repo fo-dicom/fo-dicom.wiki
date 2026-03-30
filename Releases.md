@@ -1,3 +1,18 @@
+# 5.2.6
+
+On March 30th 2026 *fo-dicom* 5.2.6 was officially released.
+
+This release contains the following bugfixes:
+* Fix FrameGeometry initialization to handle empty position and orientation arrays (#2067)
+* Set OverlayBitsPosition to value 0 as defined in dicom standard when transforming an overlay (#2087)
+
+This release contains the following changes:
+* Add Icon Image Sequence generation for DICOMDIR with IIconGenerator interface (#654)
+* Strong Name fo-dicom.Imaging.ImageSharp and fo-dicom.Imaging.ImageSharp.NetStandard projects
+* Close the tcpClient in case an exception happens within DicomServer (#1991)
+
+There are **no breaking changes** from version 5.2.5 to version 5.2.6
+
 # 5.2.5
 
 On November 16th 2025 *fo-dicom* 5.2.5 was officially released.
